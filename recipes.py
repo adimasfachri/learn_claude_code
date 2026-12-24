@@ -1,7 +1,7 @@
 """Built-in recipes and the logic that matches them to your ingredients."""
 
 RECIPES = {
-    "Nasi goreng": {"nasi", "telur", "bawang putih", "kecap asin"},
+    "Nasi goreng": {"nasi", "telur", "bawang putih", "kecap manis", "saus sambel", "bawang merah"},
     "Telur dadar": {"telur", "mentega", "garam"},
     "Pasta bawang putih": {"pasta", "bawang putih", "minyak zaitun"},
     "Sup tomat": {"tomat", "bawang bombai", "bawang putih", "garam"},
