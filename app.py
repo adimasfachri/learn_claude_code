@@ -1,4 +1,4 @@
-"""Suggest foods you can make. Usage: python3 app.py "egg, butter, salt" """
+"""Suggest foods you can make. Usage: python3 app.py "telur, mentega, garam" """
 
 import sys
 
@@ -8,15 +8,15 @@ from recipes import find_recipes, parse_ingredients
 def main(args):
     have = parse_ingredients(",".join(args))
     if not have:
-        print('Usage: python3 app.py "egg, butter, salt"')
+        print('Cara pakai: python3 app.py "telur, mentega, garam"')
         return 1
 
     matches = find_recipes(have)
     if not matches:
-        print("No matching recipes. Try adding more ingredients.")
+        print("Tidak ada resep yang cocok. Coba tambahkan bahan lain.")
         return 0
 
-    print("You can make:")
+    print("Kamu bisa membuat:")
     for name in matches:
         print(f"- {name}")
     return 0

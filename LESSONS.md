@@ -1,13 +1,13 @@
 # Learning Claude Code with a food recommender
 
-Run the app: `python3 app.py "egg, butter, salt"`
+Run the app: `python3 app.py "telur, mentega, garam"`
 Run the tests: `python3 -m unittest`
 
 Tick a stage when its "Done when" is true. Ask Claude for help at any point.
 
 ## [ ] Stage 1: Basics
 - [ ] Ask: `explain @recipes.py to me like I'm new to Python`
-- [ ] Type `! python3 app.py "egg, butter"` and see that nothing matches
+- [ ] Type `! python3 app.py "telur, mentega"` and see that nothing matches
 - [ ] Ask Claude to show recipes you're close to making and which ingredients are missing, with a test
 - [ ] While Claude is working, press Esc to interrupt, then tell it to continue
 - [ ] Type `/clear`, then `/resume` to return to the earlier conversation

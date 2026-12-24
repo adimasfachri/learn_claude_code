@@ -1,17 +1,17 @@
 """Built-in recipes and the logic that matches them to your ingredients."""
 
 RECIPES = {
-    "Fried rice": {"rice", "egg", "garlic", "soy sauce"},
-    "Omelette": {"egg", "butter", "salt"},
-    "Garlic pasta": {"pasta", "garlic", "olive oil"},
-    "Tomato soup": {"tomato", "onion", "garlic", "salt"},
-    "Pancakes": {"flour", "egg", "milk"},
-    "Grilled cheese": {"bread", "cheese", "butter"},
+    "Nasi goreng": {"nasi", "telur", "bawang putih", "kecap asin"},
+    "Telur dadar": {"telur", "mentega", "garam"},
+    "Pasta bawang putih": {"pasta", "bawang putih", "minyak zaitun"},
+    "Sup tomat": {"tomat", "bawang bombai", "bawang putih", "garam"},
+    "Panekuk": {"tepung terigu", "telur", "susu"},
+    "Roti panggang keju": {"roti", "keju", "mentega"},
 }
 
 
 def parse_ingredients(text):
-    """Turn "Egg, rice" into {"egg", "rice"}."""
+    """Turn "Telur, nasi" into {"telur", "nasi"}."""
     return {item.strip().lower() for item in text.split(",") if item.strip()}
 
 
