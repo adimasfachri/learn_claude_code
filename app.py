@@ -2,7 +2,7 @@
 
 import sys
 
-from recipes import find_recipes, parse_ingredients
+from recipes import find_almost, find_recipes, parse_ingredients
 
 
 def main(args):
@@ -12,13 +12,19 @@ def main(args):
         return 1
 
     matches = find_recipes(have)
-    if not matches:
+    almost = find_almost(have)
+    if not matches and not almost:
         print("Tidak ada resep yang cocok. Coba tambahkan bahan lain.")
         return 0
 
-    print("Kamu bisa membuat:")
-    for name in matches:
-        print(f"- {name}")
+    if matches:
+        print("Kamu bisa membuat:")
+        for name in matches:
+            print(f"- {name}")
+    if almost:
+        print("Hampir bisa dibuat:")
+        for name, missing in almost:
+            print(f"- {name} (kurang: {', '.join(missing)})")
     return 0
 
 
