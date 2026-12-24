@@ -13,6 +13,14 @@ class ParseIngredientsTest(unittest.TestCase):
     def test_empty_text(self):
         self.assertEqual(parse_ingredients(""), set())
 
+    def test_both_sambal_spellings_match_nasi_goreng(self):
+        for spelling in ("saus sambal", "Saus Sambel"):
+            with self.subTest(spelling=spelling):
+                have = parse_ingredients(
+                    f"nasi, telur, bawang putih, kecap manis, bawang merah, {spelling}"
+                )
+                self.assertIn("Nasi goreng", find_recipes(have))
+
 
 class FindRecipesTest(unittest.TestCase):
     def test_finds_recipe_when_you_have_everything(self):
